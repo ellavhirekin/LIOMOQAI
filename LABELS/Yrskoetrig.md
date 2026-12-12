@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Yrskoetrig.webp|242]]
+![242](../../-%20Images/Yrskoetrig.webp)
 ### Definition
 An Umbrella term for Xenogenders related to spirals and spiral patterns, cyclones, magic, eternity, endlessness, incomprehensibility, and nonsensical things and occurrences.
 ### Related

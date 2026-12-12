@@ -7,7 +7,7 @@ Element: N/A
 ---
 ### Flag
 
-![[Psychology ExInterest.webp|226x136]]
+![226x136](../../-%20Images/Psychology%20ExInterest.webp)
 ### Definition
 An ExInterest in Psychology.
 ### Related

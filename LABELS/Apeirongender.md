@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Apeirongender.webp|234x140]]
+![234x140](../../-%20Images/Apeirongender.webp)
 ### Definition
 A Xenogender where one's gender is both Agender and Pangender, otherwise feeling like everything and nothing, or every gender and genderless, at the same time.
 ### Related

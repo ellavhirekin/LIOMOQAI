@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Deepdial.webp|253x142]]
+![253x142](../../-%20Images/Deepdial.webp)
 ### Definition
 A gender for those who feel a connection with the deep sea and the creatures that reside within its depths.
 ### Related

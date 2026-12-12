@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Timenoiric.webp|304x171]]
+![304x171](../../-%20Images/Timenoiric.webp)
 ### Definition
 A Xenogender relating to magic, power, sunsets, and evil aesthetics/motifs without being intrinsically evil.
 

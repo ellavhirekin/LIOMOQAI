@@ -7,7 +7,7 @@ Element: N/A
 ---
 ### Flag
 
-![[Artemisian.webp|199x112]]
+![199x112](../../-%20Images/Artemisian.webp)
 ### Definition
 A term to describe one who has a fluid gender presentation. One's gender expression is important to their identity.
 ### Related

@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Inkygender.webp|226x136]]
+![226x136](../../-%20Images/Inkygender.webp)
 ### Definition
 A Xenogender related to pens and doodles.
 ### Related

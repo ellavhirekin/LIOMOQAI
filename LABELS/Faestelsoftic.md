@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Faestelsoftic.webp|196x110]]
+![196x110](../../-%20Images/Faestelsoftic.webp)
 ### Definition
 A gender related to fairy tales, knights, pastels, softness, and royalty.
 

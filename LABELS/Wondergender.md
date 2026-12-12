@@ -7,7 +7,7 @@ Element: N/A
 ---
 ### Flag
 
-![[Wondergender.webp|125x78]]
+![125x78](../../-%20Images/Wondergender.webp)
 ### Definition
 A Xenogender that is strongly connected to mystery and magic.
 ### Related

@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Weirdcoric.webp|250x149]]
+![250x149](../../-%20Images/Weirdcoric.webp)
 ### Definition
 An Aesthetigender centered around Weirdcore elements.
 ### Related

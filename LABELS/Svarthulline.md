@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Svarthulline.webp|275x165]]
+![275x165](../../-%20Images/Svarthulline.webp)
 ### Definition
 A Xenogender related to black holes, infinity, nothingness, the void, and unknown objects.
 ### Related

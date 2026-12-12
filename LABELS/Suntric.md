@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Suntric.webp|196x137]]
+![196x137](../../-%20Images/Suntric.webp)
 ### Definition
 A term for those who present themselves as gender neutral and who are connected to the sun.
 ### Related

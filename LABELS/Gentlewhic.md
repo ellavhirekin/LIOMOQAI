@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Gentlewhic.webp|231x139]]
+![231x139](../../-%20Images/Gentlewhic.webp)
 ### Definition
 A gender that feels soft, airy and white, like angel wings, clouds or fluffy white blankets.
 ### Related

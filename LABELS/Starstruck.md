@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Starstruck.webp|227x128]]
+![227x128](../../-%20Images/Starstruck.webp)
 ### Definition
 A term for when someone feels a connection to the stars in a disbelieving way.
 ### Related

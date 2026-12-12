@@ -7,7 +7,7 @@ Element: Space
 ---
 ### Flag
 
-![[Entropien.webp|208x125]]
+![208x125](../../-%20Images/Entropien.webp)
 ### Definition
 A Xenogender related to cosmic energy and the vastness of the universe. Unfathomably large, chaotic, and unstable.
 ### Related

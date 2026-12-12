@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Funkin.webp|211x127]]
+![211x127](../../-%20Images/Funkin.webp)
 ### Definition
 A term for those who identify as the concept of fun on multiple or all levels!
 ### Related

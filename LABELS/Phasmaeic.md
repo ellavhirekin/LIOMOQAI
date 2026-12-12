@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Phasmaeic.webp|175x115]]
+![175x115](../../-%20Images/Phasmaeic.webp)
 ### Definition
 A Xenogender related to ghosts, but not to being scary/violent.
 ### Related

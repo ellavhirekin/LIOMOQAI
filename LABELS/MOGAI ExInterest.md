@@ -7,7 +7,7 @@ Element: N/A
 ---
 ### Flag
 
-![[MOGAI ExInterest.webp|201x121]]
+![201x121](../../-%20Images/MOGAI%20ExInterest.webp)
 ### Definition
 An ExInterest in MOGAI, Xenogenders, Microlabels, and related terms.
 ### Related

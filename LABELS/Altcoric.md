@@ -7,7 +7,7 @@ Element: N/A
 ---
 ### Flag
 
-![[Altcoric.webp|252x131]]
+![252x131](../../-%20Images/Altcoric.webp)
 ### Definition
 
 ### Related

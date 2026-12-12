@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Magicbeing.webp|209x125]]
+![209x125](../../-%20Images/Magicbeing.webp)
 ### Definition
 A gender related to being magical and just a "being" or a being made of magic.
 ### Related

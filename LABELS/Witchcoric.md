@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Witchcoric-1.webp|243x145]]
+![243x145](../../-%20Images/Witchcoric-1.webp)
 ### Definition
 An Aesthetigender centered around Witchcore elements.
 ### Related

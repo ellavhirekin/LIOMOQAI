@@ -7,10 +7,10 @@ Element: wip
 ---
 ### Flag
 
-![[Floradeeric.webp|240]]
+![240](../../-%20Images/Floradeeric.webp)
 ### Definition
 A Deergender identity related to deers covered in moss/flora/with overgrown antlers. The gender might feel slightly mythical and cryptid in nature but elegant and wary like a deer.
 ### Related
-[[- Labels/Deergender]]
+[Deergender](../../-%20Labels/Deergender.md)
 
 ### Notes

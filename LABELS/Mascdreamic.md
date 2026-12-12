@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Mascdreamic.webp|254x143]]
+![254x143](../../-%20Images/Mascdreamic.webp)
 ### Definition
 A masculine xenogender related dreams, dreamy things, dreamy aesthetics, ect. This gender might feel dreamy and/or soft.
 ### Related

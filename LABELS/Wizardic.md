@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Wizardic.webp|217x130]]
+![217x130](../../-%20Images/Wizardic.webp)
 ### Definition
 An Aesthetigender related to wizards and/or wizard-related aesthetics.
 ### Related

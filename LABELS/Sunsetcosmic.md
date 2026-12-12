@@ -7,7 +7,7 @@ Element: Space
 ---
 ### Flag
 
-![[Sunsetcosmic.webp|207x147]]
+![207x147](../../-%20Images/Sunsetcosmic.webp)
 ### Definition
 A Xenogender for those who have a connection to sunsets as well as space, stars, space dust, galaxies, planets, and the cosmos.
 ### Related

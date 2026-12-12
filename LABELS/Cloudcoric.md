@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Cloudcoric.webp|228]]
+![228](../../-%20Images/Cloudcoric.webp)
 
 ### Definition
 An Aesthetigender centered around cloudcore elements.

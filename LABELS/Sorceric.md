@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Sorceric.webp|268x163]]
+![268x163](../../-%20Images/Sorceric.webp)
 ### Definition
 A Xenogender that is linked to the feeling of being a sorcerer/sorceress, magic, fantasy aesthetics, and the feeling of being filled with inner power.
 ### Related

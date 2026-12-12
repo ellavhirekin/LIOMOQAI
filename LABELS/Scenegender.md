@@ -7,7 +7,7 @@ Element: N/A
 ---
 ### Flag
 
-![[Scenegender.webp|241x144]]
+![241x144](../../-%20Images/Scenegender.webp)
 ### Definition
 Umbrella term for Aestheticgenders or Xenogenders made of a unique scene or setting that cannot be described using simple terms or by combining genders.
 ### Related

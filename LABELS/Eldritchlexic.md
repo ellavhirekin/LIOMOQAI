@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Eldritchlexic.webp|219x131]]
+![219x131](../../-%20Images/Eldritchlexic.webp)
 ### Definition
 A Lexegender connected to the word "Eldritch".
 ### Related

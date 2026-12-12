@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Sillything.webp|234x117]]
+![234x117](../../-%20Images/Sillything.webp)
 ### Definition
 A Xenogender related to being silly and a thing.
 

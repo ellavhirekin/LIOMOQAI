@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Multisouled.webp|209x143]]
+![209x143](../../-%20Images/Multisouled.webp)
 ### Definition
 A label for one who has many important aspects, identities, names, or “pieces” of themself within.
 ### Related

@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Eldritchine.webp|203x121]]
+![203x121](../../-%20Images/Eldritchine.webp)
 ### Definition
 A Xenogender relating to eldritch horrors in some way.
 ### Related

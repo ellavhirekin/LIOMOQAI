@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Spellcastic.webp|255x153]]
+![255x153](../../-%20Images/Spellcastic.webp)
 ### Definition
 A Xenogender related to casting spells, magic wands, magic in general, & witches and wizards.
 ### Related

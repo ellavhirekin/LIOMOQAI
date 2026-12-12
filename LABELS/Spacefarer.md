@@ -7,7 +7,7 @@ Element: Space
 ---
 ### Flag
 
-![[Spacefarer.webp|201x113]]
+![201x113](../../-%20Images/Spacefarer.webp)
 ### Definition
 A gender for those who feels as if their identity is alien in any way, whether literal or metaphorical
 ### Related

@@ -7,9 +7,9 @@ Element: wip
 ---
 ### Flag
 
-![[Webcoric.webp|211x126]]
+![211x126](../../-%20Images/Webcoric.webp)
 ### Definition
 An Aesthetigender centered around Webcore elements
 ### Related
-[[- Labels/Webcore]]
+[Webcore](../../-%20Labels/Webcore.md)
 ### Notes

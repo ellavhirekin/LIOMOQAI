@@ -7,7 +7,7 @@ Element: wip
 ---
 ### Flag
 
-![[Cosmofae-1.webp|250x167]]
+![250x167](../../-%20Images/Cosmofae-1.webp)
 ### Definition
 A fluid non-binary gender that never feels masculine, with a connection to celestial and space-related themes. 
 ### Related

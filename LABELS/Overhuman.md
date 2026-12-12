@@ -7,7 +7,7 @@ Element: N/A
 ---
 ### Flag
 
-![[Overhuman.webp|219x131]]
+![219x131](../../-%20Images/Overhuman.webp)
 ### Definition
 An Alterhuman term in which one identifies as both human AND Alterhuman.
 ### Related

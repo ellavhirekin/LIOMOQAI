@@ -7,7 +7,7 @@ Element: N/A
 ---
 ### Flag
 
-![[Gendercollector.webp|270x162]]
+![270x162](../../-%20Images/Gendercollector.webp)
 ### Definition
 A term for when one's gender is fluid, but cannot find only just a few terms that fit them, so they collect or "hoard" genders.
 ### Related
